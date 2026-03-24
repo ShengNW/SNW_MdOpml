@@ -1,0 +1,14 @@
+# Build artifacts
+/target/
+**/*.log
+build_last.log
+
+# Rust toolchain/cache directories (if someone places them here by mistake)
+/rustup/
+/cargo/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
